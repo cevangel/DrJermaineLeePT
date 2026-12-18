@@ -1183,6 +1183,51 @@ a.btn-about:hover {
   text-transform: uppercase;
   line-height: 24px;
 }
+.fbone-header-top .repair-icon-box .text .head-content a {
+  color: inherit;
+}
+.fbone-header-top .repair-icon-box .text .head-content a:hover {
+  color: #396876;
+}
+.fbone-header-top .repair-icon-box .text .head-email {
+  text-transform: none;
+  font-size: 14px;
+  line-height: 20px;
+}
+@media (min-width: 992px) {
+  .header-top-info > .row > div:nth-child(2) {
+    width: 25%;
+  }
+  .header-top-info > .row > div:nth-child(3) {
+    width: 41.66666667%;
+  }
+}
+@media (max-width: 991px) {
+  .header-top-info {
+    padding-bottom: 12px;
+  }
+  .fbone-header-top .header-top-info .repair-icon-box {
+    margin-top: 12px;
+    padding-left: 46px;
+  }
+  .fbone-header-top .header-top-info .repair-icon-box .icon-container {
+    left: 0;
+    top: 2px;
+    width: 34px;
+    height: 34px;
+    line-height: 34px;
+    font-size: 18px;
+  }
+  .fbone-header-top .header-top-info .repair-icon-box .text,
+  .fbone-header-top .header-top-info .repair-icon-box .text .head-heading {
+    font-size: 14px;
+    line-height: 20px;
+    padding-top: 0;
+  }
+  .fbone-header-top .header-top-info .repair-icon-box .text .head-content {
+    line-height: 20px;
+  }
+}
 .fbone-header-top .btn-quote {
   float: right;
   margin-top: 32px;
